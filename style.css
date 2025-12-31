@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+.atm-container {
+  background: white;
+  padding: 25px;
+  width: 360px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+}
+
+body.dark .atm-container {
+  background: #1e293b;
+}
+
+h1 {
+  color: #0057b8;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 2px solid #0057b8;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #0057b8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+button:hover {
+  background: #00449e;
+}
+
+.admin-btn {
+  background: #2c3e50;
+}
+
+.logout-btn {
+  background: #c0392b;
+}
+
+#history {
+  margin-top: 10px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.history-item {
+  background: #eef3ff;
+  padding: 6px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+body.dark .history-item {
+  background: #334155;
+}
+
+.dark-toggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.note-card {
+  background: #e8f0ff;
+  border-left: 5px solid #0057b8;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+body.dark .note-card {
+  background: #334155;
+}
+
+#error {
+  color: #c0392b;
+  font-weight: bold;
+  text-align: center;
+}

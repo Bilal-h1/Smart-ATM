@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atm-container">
+    <h1>🔐 Admin Panel</h1>
+    <div class="admin-inputs">
+      <input type="number" id="n5000" placeholder="Rs 5000 notes">
+      <input type="number" id="n1000" placeholder="Rs 1000 notes">
+      <input type="number" id="n500" placeholder="Rs 500 notes">
+      <input type="number" id="n100" placeholder="Rs 100 notes">
+      <input type="number" id="n50" placeholder="Rs 50 notes">
+      <input type="number" id="n20" placeholder="Rs 20 notes">
+      <input type="number" id="n10" placeholder="Rs 10 notes">
+    </div>
+    <button onclick="refillATM()">Refill ATM</button>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+    <div id="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart ATM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atm-container">
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+    <h1>🏦 Smart ATM</h1>
+    <input type="number" id="amount" placeholder="Enter amount">
+    <button onclick="dispenseCash()">Withdraw</button>
+    <div id="result"></div>
+    <h3>📜 Transaction History</h3>
+    <div id="history"></div>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
